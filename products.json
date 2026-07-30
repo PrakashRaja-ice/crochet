@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Marigold Granny Square Throw",
+      "description": "A generous throw of hand-joined granny squares in marigold, rust and cream cotton.",
+      "price": 5499,
+      "category": "Home",
+      "image": "img/p1-granny-throw.jpg",
+      "featured": true
+    },
+    {
+      "id": "p2",
+      "name": "Sandstone Bucket Hat",
+      "description": "Tightly worked cotton bucket hat with a soft brim that holds its shape all summer.",
+      "price": 1299,
+      "category": "Accessories",
+      "image": "img/p2-bucket-hat.jpg",
+      "featured": true
+    },
+    {
+      "id": "p3",
+      "name": "Cloudwool Baby Blanket",
+      "description": "Feather-light merino blend blanket in a shell stitch, gentle on newborn skin.",
+      "price": 3899,
+      "category": "Baby",
+      "image": "img/p3-baby-blanket.jpg",
+      "featured": true
+    },
+    {
+      "id": "p4",
+      "name": "Terracotta Plant Hanger",
+      "description": "Macrame-inspired crochet hanger sized for a six inch pot.",
+      "price": 899,
+      "category": "Home",
+      "image": "img/p4-plant-hanger.jpg",
+      "featured": false
+    },
+    {
+      "id": "p5",
+      "name": "Fisherman Cable Cardigan",
+      "description": "Chunky cable cardigan worked in undyed wool, made to order in your size.",
+      "price": 8999,
+      "category": "Apparel",
+      "image": "img/p5-cable-cardigan.jpg",
+      "featured": false
+    },
+    {
+      "id": "p6",
+      "name": "Sage Market Tote",
+      "description": "Sturdy open-weave tote that stretches to hold a full market run.",
+      "price": 1699,
+      "category": "Accessories",
+      "image": "img/p6-market-tote.jpg",
+      "featured": false
+    }
+  ]
+}

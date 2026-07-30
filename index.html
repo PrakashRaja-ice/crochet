@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Crochet Nurse by Akku — Handmade Crochet Studio</title>
+<meta name="description" content="Crochet Nurse by Akku: slow-made crochet blankets, apparel, baby gifts and home pieces, handmade to order with prices in rupees." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Crochet Nurse by Akku — Handmade Crochet Studio" />
+<meta property="og:description" content="Handmade crochet blankets, apparel, baby gifts and home pieces, made to order by Akku." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="./" />
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Karla:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Crochet Nurse by Akku","description":"Handmade crochet blankets, apparel, baby gifts and home pieces made to order.","priceRange":"Rs. 800 - Rs. 9000","email":"hello@crochetnurse.com"}
+</script>
+</head>
+<body>
+
+<div id="toasts"></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#home" data-page="home">
+      <b>Crochet Nurse</b>
+      <span>by Akku</span>
+    </a>
+    <nav class="main">
+      <a href="#home" data-page="home" class="active">Home</a>
+      <a href="#shop" data-page="shop">Shop</a>
+      <a href="#craft" data-page="craft">Our Craft</a>
+      <a href="#contact" data-page="contact">Contact</a>
+      <a href="#admin" data-page="admin" id="admin-link">Admin</a>
+    </nav>
+    <div class="head-actions">
+      <button class="btn ghost sm" id="login-btn">Admin login</button>
+      <button class="btn ghost sm" id="logout-btn" hidden>Sign out</button>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="page-home">
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow">Handmade crochet studio</span>
+        <h1>Warm, slow-made crochet for everyday living.</h1>
+        <p class="lead">Every blanket, cardigan and baby gift is worked stitch by stitch by Akku — natural yarns, honest prices in rupees, and no two pieces exactly alike.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#shop" data-page="shop">Browse the collection</a>
+          <a class="btn ghost" href="#contact" data-page="contact">Request a commission</a>
+        </div>
+        <div class="stats">
+          <div><b>100%</b><span>Hand worked</span></div>
+          <div><b>7 days</b><span>Typical make time</span></div>
+          <div><b>Custom</b><span>Sizes &amp; colours</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="img/hero-crochet.jpg" alt="Hand-crocheted blankets and yarn arranged in a sunlit studio" />
+      </div>
+    </div>
+
+    <div class="wrap" style="padding-bottom:3rem">
+      <div class="pillars">
+        <div class="pillar"><div class="dot">🧶</div><h3>Natural yarns</h3><p>Cotton, merino and undyed wool chosen for softness that lasts through years of washing.</p></div>
+        <div class="pillar"><div class="dot">✂️</div><h3>Made to order</h3><p>Pick a colour, a size, a stitch — each piece is started only after you order it.</p></div>
+        <div class="pillar"><div class="dot">🤍</div><h3>Fair pricing</h3><p>Prices in rupees reflect the yarn and the hours, with nothing hidden at checkout.</p></div>
+      </div>
+    </div>
+
+    <div class="wrap" style="padding-bottom:4rem">
+      <div class="section-head">
+        <div><span class="eyebrow">Featured</span><h2>Pieces on the hook right now</h2></div>
+        <a class="btn ghost sm" href="#shop" data-page="shop">See everything</a>
+      </div>
+      <div class="grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="page-shop" class="page" hidden>
+    <div class="wrap">
+      <span class="eyebrow">The collection</span>
+      <h1>Shop handmade crochet</h1>
+      <p style="margin-top:.6rem">Browsing is open to everyone. <span id="shop-count"></span> available today.</p>
+
+      <div class="filters" style="margin-top:2rem">
+        <div id="chips" style="display:flex;gap:.5rem;flex-wrap:wrap"></div>
+        <div class="search"><input id="shop-search" type="search" placeholder="Search pieces…" aria-label="Search products" /></div>
+      </div>
+
+      <div class="grid" id="shop-grid"></div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="page-craft" class="page" hidden>
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Our craft</span>
+        <h1>From a single strand to a finished piece.</h1>
+        <p style="margin-top:1rem">Crochet Nurse started as evening stitching between hospital shifts. Today every order still passes through one pair of hands — Akku's — from choosing the yarn to weaving in the last end.</p>
+        <ol class="steps">
+          <li><b>01</b><span>Yarn is sourced in small lots and washed before work begins.</span></li>
+          <li><b>02</b><span>A swatch fixes the tension so the finished size is exact.</span></li>
+          <li><b>03</b><span>The piece is worked in one run, usually across five to seven evenings.</span></li>
+          <li><b>04</b><span>Blocked, pressed, photographed and posted with care notes.</span></li>
+        </ol>
+      </div>
+      <img src="img/craft-hands.jpg" alt="Hands crocheting with a wooden hook and cream yarn" />
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="page-contact" class="page" hidden>
+    <div class="wrap" style="max-width:640px">
+      <span class="eyebrow">Contact</span>
+      <h1>Commissions &amp; enquiries</h1>
+      <p style="margin:.8rem 0 2rem">Tell Akku what you have in mind — colours, size, the occasion — and you will get a quote in rupees within two working days.</p>
+      <form class="panel" id="contact-form">
+        <div class="two">
+          <div class="field"><label for="c-name">Name</label><input id="c-name" required placeholder="Your name" /></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" required placeholder="you@example.com" /></div>
+        </div>
+        <div class="field"><label for="c-message">What would you like made?</label><textarea id="c-message" rows="5" required placeholder="A baby blanket in sage and cream…"></textarea></div>
+        <button class="btn" type="submit">Send enquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ADMIN -->
+  <section id="page-admin" class="page" hidden>
+    <div class="wrap">
+      <div class="panel locked" id="admin-locked">
+        <span class="eyebrow">Studio access</span>
+        <h2 style="margin-top:.4rem;font-size:1.7rem">Admin sign in required</h2>
+        <p style="margin:.7rem 0 1.4rem">Customers can browse the catalogue freely. Signing in unlocks adding products, uploading photos, editing prices and deleting pieces.</p>
+        <button class="btn" id="locked-login">Open admin login</button>
+      </div>
+
+      <div id="admin-panel" hidden>
+        <div class="admin-head">
+          <div>
+            <span class="eyebrow">Admin studio</span>
+            <h1 style="font-size:2.4rem;margin-top:.3rem">Manage products</h1>
+            <p>Upload a photo, set the price in rupees, edit details or remove a piece.</p>
+          </div>
+          <button class="btn" id="add-btn">+ Add product</button>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b id="stat-count">0</b><span>Published pieces</span></div>
+          <div class="stat"><b id="stat-featured">0</b><span>Featured on home</span></div>
+          <div class="stat"><b id="stat-value">Rs. 0</b><span>Catalogue value</span></div>
+        </div>
+        <div class="grid" id="admin-grid"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div style="max-width:22rem">
+      <p class="display" style="font-size:1.2rem;color:var(--ink)">Crochet Nurse</p>
+      <p style="margin-top:.4rem;font-size:.9rem">Slow-made crochet by Akku, worked stitch by stitch in a small home studio. Wholesale and custom commissions welcome.</p>
+    </div>
+    <div class="links">
+      <div>
+        <span class="eyebrow">Browse</span>
+        <a href="#shop" data-page="shop">Collection</a>
+        <a href="#craft" data-page="craft">Our craft</a>
+        <a href="#contact" data-page="contact">Contact</a>
+      </div>
+      <div>
+        <span class="eyebrow">Studio</span>
+        <span>hello@crochetnurse.com</span>
+        <span>Mon–Sat, 9–6</span>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">© <span id="year"></span> Crochet Nurse by Akku. All pieces handmade to order.</div>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="login-modal">
+  <div class="backdrop"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Admin login">
+    <button class="close" data-close aria-label="Close">×</button>
+    <span class="eyebrow">Studio access</span>
+    <h3 style="margin:.3rem 0 1.2rem">Admin login</h3>
+    <form id="login-form">
+      <div class="field"><label for="l-user">Username</label><input id="l-user" autocomplete="username" required placeholder="Studio username" /></div>
+      <div class="field"><label for="l-pass">Password</label><input id="l-pass" type="password" autocomplete="current-password" required placeholder="••••••••" /></div>
+      <button class="btn" type="submit" style="width:100%">Sign in</button>
+    </form>
+  </div>
+</div>
+
+<!-- EDITOR MODAL -->
+<div class="modal" id="editor-modal">
+  <div class="backdrop"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Product editor">
+    <button class="close" data-close aria-label="Close">×</button>
+    <h3 id="editor-title">Add product</h3>
+    <p style="font-size:.88rem;margin:.3rem 0 1.2rem">Photo, price and details appear on the public shop page.</p>
+    <form id="editor-form">
+      <div class="field"><label for="f-name">Name</label><input id="f-name" required placeholder="Marigold granny square throw" /></div>
+      <div class="two">
+        <div class="field"><label for="f-price">Price (Rs.)</label><input id="f-price" type="number" min="0" step="0.01" required placeholder="1499" /></div>
+        <div class="field"><label for="f-category">Category</label><input id="f-category" placeholder="Home" /></div>
+      </div>
+      <div class="field"><label for="f-desc">Description</label><textarea id="f-desc" rows="3" placeholder="Worked in cotton, finished with a scalloped edge…"></textarea></div>
+      <div class="field">
+        <label for="f-image">Product photo</label>
+        <input id="f-image" type="file" accept="image/*" />
+        <img id="f-preview" class="preview" src="img/product-placeholder.jpg" alt="Product photo preview" />
+      </div>
+      <div class="switch">
+        <div><label for="f-featured" style="margin:0">Feature on the homepage</label><p style="font-size:.8rem">Shows in the featured row.</p></div>
+        <input id="f-featured" type="checkbox" />
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" data-close>Cancel</button>
+        <button class="btn" type="submit">Save product</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- DETAILS MODAL -->
+<div class="modal" id="details-modal">
+  <div class="backdrop"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Product details">
+    <button class="close" data-close aria-label="Close">×</button>
+    <img id="d-img" class="preview" style="margin-top:0" src="img/product-placeholder.jpg" alt="" />
+    <span class="eyebrow" id="d-cat" style="display:block;margin-top:1rem"></span>
+    <h3 id="d-name" style="margin-top:.2rem"></h3>
+    <p class="price" id="d-price" style="font-size:1.3rem;margin-top:.4rem"></p>
+    <p id="d-desc" style="margin-top:.8rem"></p>
+    <div class="modal-actions">
+      <button class="btn ghost" type="button" data-close>Close</button>
+      <a class="btn" href="#contact" data-page="contact" data-close>Enquire about this piece</a>
+    </div>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
