@@ -274,6 +274,39 @@
 
   $("#add-btn").addEventListener("click", function () { openEditor(null); });
 
+  /* ADMIN: publish changes to the hosted site.
+     Product edits live in this browser's localStorage, so a hosted page only
+     shows them to you. Download the updated products.json and commit it to the
+     repo — then every visitor sees the new prices, photos and details. */
+  $("#export-btn").addEventListener("click", function () {
+    var blob = new Blob([JSON.stringify({ products: products }, null, 2)], { type: "application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = "products.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    toast("products.json downloaded — replace the file in your repo to publish.", "ok");
+  });
+
+  $("#import-btn").addEventListener("click", function () { $("#import-file").click(); });
+  $("#import-file").addEventListener("change", function (e) {
+    var file = e.target.files && e.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var data = JSON.parse(String(reader.result));
+        var list = Array.isArray(data) ? data : (data && data.products);
+        if (!Array.isArray(list) || !list.length) throw new Error("bad file");
+        products = list;
+        save(); renderAll();
+        toast("Catalogue imported.", "ok");
+      } catch (err) { toast("That file is not a valid products.json.", "err"); }
+    };
+    reader.readAsText(file);
+    e.target.value = "";
+  });
+
   /* ADMIN: image upload — the chosen file is read in the browser with FileReader,
      turned into a data URL and saved with the product (no server needed). */
   $("#f-image").addEventListener("change", function (e) {
@@ -289,6 +322,8 @@
   /* ADMIN: save — adds a new product or writes the edited price / photo /
      details back onto the existing one, then persists to localStorage. */
   $("#editor-form").addEventListener("submit", function (e) {
+    e.preventDefault(); /* stop the form reloading the page — otherwise edits are lost */
+
 
     var name = $("#f-name").value.trim();
     var price = Number($("#f-price").value);
