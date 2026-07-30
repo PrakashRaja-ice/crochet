@@ -153,7 +153,12 @@
             <h1 style="font-size:2.4rem;margin-top:.3rem">Manage products</h1>
             <p>Upload a photo, set the price in rupees, edit details or remove a piece.</p>
           </div>
-          <button class="btn" id="add-btn">+ Add product</button>
+          <div class="actions">
+            <button class="btn" id="add-btn">+ Add product</button>
+            <button class="btn ghost" id="export-btn">Download products.json</button>
+            <button class="btn ghost" id="import-btn">Import products.json</button>
+            <input type="file" id="import-file" accept="application/json,.json" hidden>
+          </div>
         </div>
         <div class="stat-row">
           <div class="stat"><b id="stat-count">0</b><span>Published pieces</span></div>
